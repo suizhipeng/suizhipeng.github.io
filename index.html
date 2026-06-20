@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="睢志鹏，清华大学精密仪器系博士生，研究具身仿真、神经形态视觉与高效 AI 系统。" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>睢志鹏 | Zhipeng Sui</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#about">跳至正文</a>
+
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="home-link" href="#about">Zhipeng Sui</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" aria-label="主导航">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#honors">Honors</a>
+          <a href="#experience">Experience</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <aside class="sidebar" aria-label="个人资料">
+        <img class="avatar" src="assets/images/profile.jpg" alt="睢志鹏的个人照片" />
+        <h1>睢志鹏 <span>Zhipeng Sui</span></h1>
+        <p class="role">清华大学精密仪器系博士生<br />Ph.D. Candidate</p>
+        <ul class="profile-list">
+          <li><span aria-hidden="true">▣</span> Tsinghua University</li>
+          <li><span aria-hidden="true">⌖</span> Beijing, China</li>
+          <li><span aria-hidden="true">◫</span> <a href="https://scholar.google.com.hk/citations?user=1HfmCxUAAAAJ&amp;hl=zh-CN&amp;oi=ao" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><span aria-hidden="true">▤</span> <a href="#publications">Publications</a></li>
+        </ul>
+      </aside>
+
+      <article class="content">
+        <section id="about" class="content-section hero-section">
+          <p class="hello">👨‍🎓 About Me</p>
+          <p>我目前是清华大学精密仪器系博士生，研究领域为<strong>神经形态视觉、深度学习、类脑计算</strong>。研究课题包括事件数据表征、异步特征学习、开放世界感知、低延迟目标检测和低功耗眼动追踪，相关成果发表于 <strong>CVPR、ICLR、ECCV、IEEE VR</strong> 等会议。</p>
+          <p>参与科技创新 2030—“脑科学与类脑研究”重大项目，作为“异构融合类脑计算研究平台”的<strong>“类脑数据库”子课题学生负责人</strong>。</p>
+          <p>在华为 2012 实验室实习，围绕<strong>具身仿真数据合成、图像渲染技术、AI 系统推理加速与执行优化</strong>等领域开展研究。</p>
+          <div class="research-callout">
+            <strong>Research interests</strong>
+            <span>Neuromorphic Vision</span>
+            <span>Deep Learning</span>
+            <span>Brain-Inspired Computing</span>
+          </div>
+        </section>
+
+        <section id="news" class="content-section">
+          <h2>🔥 News</h2>
+          <ul class="dated-list news-list">
+            <li><time>2026.06</time><span><em>Intra-Class Consistency Guided Class-Agnostic Event Segmentation</em> 与 <em>Low-latency Event-based Object Detection with Spatially-Sparse Linear Attention</em> 被 <strong>ECCV 2026</strong> 接收。</span></li>
+            <li><time>2026.02</time><span><em>Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras in Heterogeneous Velocity Scenarios</em> 被 <strong>CVPR 2026</strong> 接收。</span></li>
+            <li><time>2026.01</time><span><em>Event-based Low-power Spiking Gaze Estimation</em> 发表于 <strong>Engineering Applications of Artificial Intelligence</strong>。</span></li>
+            <li><time>2024.03</time><span><em>Neuromorphic-Enabled Implementation of Extremely Low-Power Gaze Estimation</em> 被 <strong>IEEE VR 2024</strong> 接收。</span></li>
+          </ul>
+        </section>
+
+        <section id="publications" class="content-section">
+          <h2>📘 Selected Publications</h2>
+          <p class="publication-note">累计学术论文 <strong>13</strong> 篇，其中已发表/录用 <strong>11</strong> 篇，第一作者 <strong>7</strong> 篇。</p>
+          <article class="paper-card expanded-card">
+            <div class="paper-image"><span class="badge">ECCV 2026</span><img src="assets/images/papers/ic2-eseg.png" alt="IC2-ESeg 框架：类内一致性挖掘、轻量信息注入与跨模态蒸馏" /></div>
+            <div class="paper-text">
+              <h3>Intra-Class Consistency Guided Class-Agnostic Event Segmentation</h3>
+              <p class="authors"><strong>Zhipeng Sui</strong>, Haiqing Hao, Weihua He, <em>et al.</em></p>
+              <p>类别无关分割需要模型根据通用“物体性”识别开放世界中的任意目标，但事件数据的空间稀疏性与低冗余性，导致同一物体内部缺少稳定一致的外观线索（类内一致性弱）。为解决这一根本差异，我们提出 IC²-ESeg，从事件相机的生成机制出发恢复事件域中的类内一致性。</p>
+              <p>框架由类内一致性挖掘、轻量信息注入和跨模态蒸馏三个模块组成：利用统计噪声频率、事件时空分布和亮度梯度构建噪声、运动与亮度表征；以残差连接和视觉提示将物理表征注入图像编码器；再通过特征蒸馏与伪标签监督，把 SAM 的通用分割能力迁移至事件域。</p>
+              <div class="result-strip"><span>+0.08% 参数量</span><span>Prompt mIoU +32.7%</span><span>新建 ComScene 数据集</span></div>
+              <p class="impact">实验在 RGBE-SEG 上取得领先表现，并在 MVSEC 与自采的高分辨率 ComScene 数据集上验证了跨传感器、跨场景的零样本泛化能力，为高速运动和复杂光照环境中的开放世界事件感知提供了可扩展路径。</p>
+              <div class="paper-actions"><span class="action-disabled" aria-label="论文链接待更新">Paper · 待更新</span></div>
+            </div>
+          </article>
+
+          <article class="paper-card expanded-card">
+            <div class="paper-image"><span class="badge">ECCV 2026</span><img src="assets/images/papers/ssla.png" alt="SSLA 的稀疏状态激活与并行计算机制" /></div>
+            <div class="paper-text">
+              <h3><a href="https://arxiv.org/abs/2603.06228" target="_blank" rel="noopener">Low-latency Event-based Object Detection with Spatially-Sparse Linear Attention</a></h3>
+              <p class="authors">Haiqing Hao, <strong>Zhipeng Sui</strong>, Rong Zou, <em>et al.</em></p>
+              <p>逐事件异步检测能够发挥事件相机的低延迟优势，但现有recurrent模型难以对长事件序列进行并行训练；与此同时，提高检测精度往往需要更大的全局状态，使每个事件的更新成本和延迟同步增长。标准线性注意力虽然支持并行训练和递归推理，却会为每个事件更新全局状态，难以兼顾细粒度空间表征与计算效率。</p>
+              <p>我们提出空间稀疏线性注意力 SSLA，通过 mixture-of-spaces 状态分解把全局状态拆成局部空间状态，仅激活事件相关区域；位置感知投影保持细粒度位置信息，scatter-compute-gather 机制则让稀疏状态更新仍可在训练阶段进行高效并行计算。在此基础上构建的 SSLA-Det 实现端到端异步目标检测。</p>
+              <div class="result-strip"><span>Gen1 0.375 mAP</span><span>N-Caltech101 0.515 mAP</span><span>单事件计算量降低 20×+</span></div>
+              <p class="impact">该工作将线性注意力的并行—递归特性与事件流的空间稀疏性真正结合起来，在保持逐事件低延迟推理的同时取得异步方法中的领先精度，为车载感知、无人机避障和视觉控制等时延敏感场景提供了新的模型设计范式。</p>
+              <div class="paper-actions"><a href="https://arxiv.org/abs/2603.06228" target="_blank" rel="noopener">Paper</a></div>
+            </div>
+          </article>
+
+          <article class="paper-card expanded-card">
+            <div class="paper-image poster-image contact-crop"><span class="badge">CVPR 2026</span><img src="assets/images/papers/astw.png" alt="ASTW 的 CVPR 2026 研究海报" /></div>
+            <div class="paper-text">
+              <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html" target="_blank" rel="noopener">Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras in Heterogeneous Velocity Scenarios</a></h3>
+              <p class="authors"><strong>Zhipeng Sui</strong>, Haiqing Hao, Weihua He, Seng-Hong Lee, Wenhui Wang</p>
+              <p>事件视觉算法通常使用固定时间窗口或固定事件数量切分事件流，这种统一窗口无法适应场景动态变化；已有自适应策略又多只关注时间变化，忽略视场中快慢目标并存造成的空间异质性。ASTW 面向这种异质速度场景，同时追求时间自适应、空间局部性与可部署的计算复杂度。</p>
+              <p>方法将像素平面划分为非重叠局部空间块，并从最大信息熵原理推导空间一致性与局部信息最大化条件。进一步以事件密度得到局部时间窗口的解析解，通过空间平滑和指数移动平均增强鲁棒性，以最小时间步保持场景因果一致，并通过矢量化实现将整体复杂度控制在 O(N)。</p>
+              <div class="result-strip"><span>Gen1 最高 +2.6 mAP</span><span>EventVOT 多指标提升</span><span>首个 HVS 数据集 HetVel</span></div>
+              <p class="impact">ASTW 在循环与前馈架构、CNN 与 Transformer 主干上均带来稳定增益，并在目标检测和目标跟踪任务中优于既有切分策略。同时构建了 RGB—Event 双模态 HetVel 数据集，为具有时间与空间速度异质性的真实场景建立了新的评测基础。</p>
+              <div class="paper-actions"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html" target="_blank" rel="noopener">Paper</a><a href="https://cvpr.thecvf.com/virtual/2026/poster/39757" target="_blank" rel="noopener">Project</a><a href="https://www.youtube.com/watch?v=rezgM6Kzpaw" target="_blank" rel="noopener">Video</a></div>
+            </div>
+          </article>
+
+          <article class="paper-card expanded-card">
+            <div class="paper-image poster-image"><span class="badge">ICLR 2026</span><img src="assets/images/papers/eva.png" alt="EVA 异步事件特征学习研究海报" /></div>
+            <div class="paper-text">
+              <h3><a href="https://arxiv.org/abs/2505.11165" target="_blank" rel="noopener">Maximizing Asynchronicity in Event-based Neural Networks</a></h3>
+              <p class="authors">Haiqing Hao, Nikola Zubić, Weihua He, <strong>Zhipeng Sui</strong>, Davide Scaramuzza, Wenhui Wang</p>
+              <p>事件相机以稀疏异步序列记录视觉变化，而主流机器学习模型依赖稠密同步张量。已有 asynchronous-to-synchronous 方法能逐事件生成可供下游网络使用的特征，却常依赖表达能力有限的编码器，并以任务监督端到端训练，导致表征在复杂检测任务上性能不足、跨任务泛化能力较弱。</p>
+              <p>EVA 将事件与语言序列进行类比，把每个事件视为携带增量信息的 token，引入适合并行训练和递归推理的线性注意力异步编码器。通过多表征预测与下一表征预测等自监督任务，模型从当前和未来事件中学习结构化视觉知识，并借助局部块编码保留事件的空间局部性。</p>
+              <div class="result-strip"><span>逐事件特征更新</span><span>Gen1 0.477 mAP</span><span>识别与检测统一表征</span></div>
+              <p class="impact">EVA 在 DVS128-Gesture、N-Cars 等识别数据集上优于既有异步方法，并成为首个能在 Gen1 检测任务上取得强表现的 A2S 框架。它说明事件级异步性不必以表达能力为代价，为实时事件视觉建立了可泛化的预训练式特征学习路线。</p>
+              <div class="paper-actions"><a href="https://arxiv.org/abs/2505.11165" target="_blank" rel="noopener">Paper</a><a href="https://iclr.cc/virtual/2026/poster/10007491" target="_blank" rel="noopener">Project</a></div>
+            </div>
+          </article>
+
+          <article class="paper-card expanded-card">
+            <div class="paper-image"><span class="badge">EAAI 2026</span><img src="assets/images/papers/gaze.png" alt="低功耗脉冲眼动估计网络与图像处理方法" /></div>
+            <div class="paper-text">
+              <h3><a href="https://www.sciencedirect.com/science/article/pii/S0952197625033901" target="_blank" rel="noopener">Event-based Low-power Spiking Gaze Estimation</a></h3>
+              <p class="authors"><strong>Zhipeng Sui*</strong>, Weihua He*, Fei Liang, Yongxiang Feng, <em>et al.</em></p>
+              <p>AR/VR 眼动追踪既要求较高刷新率和精度，又受到头戴设备功耗的严格限制。已有的基于事件的眼动追踪方法常依赖 RGB 图像、主动照明或复杂深度网络，削弱了事件相机稀疏、低冗余的优势。我们因此设计了仅使用单一事件信号的完整眼动估计管线，从传感模态和算法复杂度两个层面降低功耗。</p>
+              <p>系统包含唤醒、休眠、眼部分割、眼动跟踪和视线映射五个模块。唤醒模块根据事件输入判断眼睛状态，动态选择保持休眠、调用轻量脉冲神经网络重新分割，或以稀疏形态学运算高速更新瞳孔位置，使高成本计算只在确有需要时触发。</p>
+              <div class="result-strip"><span>平均角度误差约降低 50%</span><span>功耗降低约 68%</span><span>100 mW 级 · 300 Hz</span></div>
+              <p class="impact">在公开事件眼动数据集上的实验表明，该方法同时改善精度与功耗，验证了“状态感知计算路径 + 稀疏事件处理”的有效性。其模块化设计适合资源受限的交互终端，也为神经形态传感器与脉冲计算协同设计提供了完整案例。</p>
+              <div class="paper-actions"><a href="https://www.sciencedirect.com/science/article/pii/S0952197625033901" target="_blank" rel="noopener">Paper</a><a href="https://ars.els-cdn.com/content/image/1-s2.0-S0952197625033901-mmc1.mp4" target="_blank" rel="noopener">Video</a></div>
+            </div>
+          </article>
+
+          <article class="paper-card expanded-card">
+            <div class="paper-image"><span class="badge">IEEE VR 2024</span><img src="assets/images/papers/vr-gaze.png" alt="全事件低功耗眼动追踪工作流程" /></div>
+            <div class="paper-text">
+              <h3><a href="https://ieeexplore.ieee.org/abstract/document/10536560" target="_blank" rel="noopener">Neuromorphic-Enabled Implementation of Extremely Low-Power Gaze Estimation</a></h3>
+              <p class="authors"><strong>Zhipeng Sui</strong>, Weihua He, Fei Liang, Yongxiang Feng, Qiushuang Lian, Wenhui Wang</p>
+              <p>这项工作聚焦事件相机在眼动追踪中的早期系统化实现。针对混合帧—事件方案仍需传统相机、纯事件角膜反光点方法依赖复杂照明，以及既有实时方法刷新率有限的问题，我们提出完全基于事件输入、无需复杂附加成像设备的低功耗视线估计架构。</p>
+              <p>架构首先将事件流转换为紧凑表示，由唤醒模块判断当前输入属于异常、基准还是更新状态，并据此切换休眠、轻量 SNN 分割或图像处理分支。系统只在必要时重新估计完整瞳孔区域，其余时刻沿用历史结果或执行低成本位置更新，最后通过映射函数得到屏幕视线位置。</p>
+              <div class="result-strip"><span>单事件传感模态</span><span>轻量 SNN 分割</span><span>状态自适应计算</span></div>
+              <p class="impact">原型在公开数据集上验证了精度与计算效率优势，证明事件相机可以在不依赖 RGB 模态和复杂照明的条件下完成高速眼动追踪。这项 IEEE VR 工作奠定了后续完整低功耗算法管线的设计基础，面向注视交互和注视点渲染具有直接应用潜力。</p>
+              <div class="paper-actions"><a href="https://ieeexplore.ieee.org/abstract/document/10536560" target="_blank" rel="noopener">Paper</a></div>
+            </div>
+          </article>
+        </section>
+
+        <section id="honors" class="content-section">
+          <h2>🏆 Honors and Awards</h2>
+          <ul class="dated-list compact-list">
+            <li><time>2025.10</time><span>清华大学综合一等奖学金</span></li>
+            <li><time>2025.06</time><span>华为优秀实习生</span></li>
+            <li><time>2022.06</time><span>北京市优秀毕业生</span></li>
+            <li><time>2021.12</time><span>北航榜样—大学生年度人物</span></li>
+            <li><time>2019—2021</time><span>连续三年本科生国家奖学金</span></li>
+            <li><time>2021.05</time><span>第十一届首都“挑战杯”特等奖</span></li>
+            <li><time>2019—2020</time><span>连续两年全国大学生数学竞赛一等奖</span></li>
+          </ul>
+        </section>
+
+        <section id="experience" class="content-section">
+          <h2>🎓 Experiences</h2>
+          <ul class="dated-list experience-list">
+            <li><time>2024.09—至今</time><span><strong>算法工程师，华为 2012 实验室</strong><small>具身仿真数据合成、图像渲染技术、AI 系统推理加速与执行优化</small></span></li>
+            <li><time>2022.09—至今</time><span><strong>博士，清华大学</strong><small>仪器科学与技术 · GPA 3.90/4.0（前 5%）</small></span></li>
+            <li><time>2018.09—2022.06</time><span><strong>本科，北京航空航天大学</strong><small>测控技术与仪器 · GPA 3.93/4.0（前 1%）</small></span></li>
+          </ul>
+        </section>
+
+        <footer>© <span id="year"></span> Zhipeng Sui · Last updated June 2026</footer>
+      </article>
+    </main>
+  </body>
+</html>
